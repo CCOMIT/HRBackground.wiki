@@ -20,10 +20,13 @@
 * Is second signature needed, or can we use one to cover both
 
 # Step 3: Finalize
-* HR admin will complete equivalent of _FOR INTERNAL USE ONLY_ section at bottom of _Notification and Authorization for Release of Information for Criminal Background Check_.
+* HR admin will review submission and then complete equivalent of _FOR INTERNAL USE ONLY_ section at bottom of _Notification and Authorization for Release of Information for Criminal Background Check_.
 * DRs to be notified by email of processing completion
 
-
 # Review
+* Need view that shows applicants and status of processing.  DRs will have access to this view, but only for their dept.
 
 # Reports
+* Report that dumps everything into Excel as a sort of backup
+
+# Other
