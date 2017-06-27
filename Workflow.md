@@ -8,9 +8,22 @@
 * Prospect email will be generated with unique link (GUID) included.
 * HR admin(s) to be notified by email of new Prospect entries(?)
 
-# Step 2: Prospect consent form
+# Step 2a: Prospect consent form
 * Prospects will follow link from email to access their page of site.
+* Ability to save/retain data will not be provided.  Forms must be completed in "one shot".
 * Prospect will be given n days from time email was sent to complete form
 * SSN/Driver license/etc to be stored in the vault
-* Need means of adding signature when submitting
+* Need means of adding signature when submitting.  Will probably want to store a checksum value.
 * DRs and HR admin(s) to be notified by email of submission(?)
+
+# Step 2b: Disclosure form
+* Is second signature needed, or can we use one to cover both
+
+# Step 3: Finalize
+* HR admin will complete equivalent of _FOR INTERNAL USE ONLY_ section at bottom of _Notification and Authorization for Release of Information for Criminal Background Check_.
+* DRs to be notified by email of processing completion
+
+
+# Review
+
+# Reports
