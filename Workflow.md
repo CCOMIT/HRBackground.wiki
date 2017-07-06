@@ -23,10 +23,10 @@
 * DRs and HR admin(s) to be notified by email of submission(?)
 * Is separate signature needed for both forms, or can we use one to cover both
 
-# Step 2a: Disclosure form
+## Step 2a: Disclosure form
 * May want to link to _Summary of Your Rights_, etc, rather than including text on forms.
 
-# Step 2b: Prospect consent form
+## Step 2b: Prospect consent form
 * SSN/Driver license/etc to be stored in the vault
 
 # Step 3: Finalize
