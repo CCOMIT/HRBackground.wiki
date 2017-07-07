@@ -6,19 +6,19 @@
 * Do we need separate roles for access to Faculty vs Volunteer vs Etc?
 
 # Step 1: Initiate consent process
-* DRs will create a Prospect record, completing the equivalent of _External Background Investigation Consent Form_ plus the top part of _Notification and Authorization for Release of Information for Criminal Background Check_.
-* Prospect email will be generated with unique link (GUID) included.
-* HR admin(s) to be notified by email of new Prospect entries(?)
+* DRs will create a Candidate record, completing the equivalent of _External Background Investigation Consent Form_ plus the top part of _Notification and Authorization for Release of Information for Criminal Background Check_.
+* Candidate email will be generated with unique link (GUID) included.
+* HR admin(s) to be notified by email of new Candidate entries
 ### 
-* Allow means to designate a prospect type of Faculty, Volunteer, Temp Worker, etc.
+* Allow means to designate a candidate type of Faculty, Volunteer, Temp Worker, etc.
 * They will likely be revising the current forms to eliminate and/or generalize text.  Some fields might be removed.
 * Add "Anticipated start date" and "Req. #" (is that requisition?) to fields on first page of _External Background Investigation Consent Form_
 * Need means of cancelling process.  (And ability to provide reason?)
 
-# Step 2: Prospect forms
-* Prospects will follow link from email to access their personal page of site.
+# Step 2: Candidate forms
+* Candidates will follow link from email to access their personal page of site.
 * Ability to save/retain data will not be provided.  Forms must be completed in "one shot".
-* Prospect will be given n days from time email was sent to complete form
+* Candidate will be given n days from time email was sent to complete form
 * Need means of adding signature when submitting.  Will probably want to store a checksum value.
 * DRs and HR admin(s) to be notified by email of submission(?)
 * Is separate signature needed for both forms, or can we use one to cover both
@@ -26,7 +26,7 @@
 ## Step 2a: Disclosure form
 * May want to link to _Summary of Your Rights_, etc, rather than including text on forms.
 
-## Step 2b: Prospect consent form
+## Step 2b: Candidate consent form
 * SSN/Driver license/etc to be stored in the vault
 
 # Step 3: Finalize
