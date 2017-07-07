@@ -8,7 +8,7 @@
 # Step 1: Initiate consent process
 * DRs will create a Candidate record, completing the equivalent of _External Background Investigation Consent Form_ plus the top part of _Notification and Authorization for Release of Information for Criminal Background Check_.
 * Candidate email will be generated with unique link (GUID) included.
-* HR admin(s) to be notified by email of new Candidate entries
+* HR admin(s) to be notified by email of new Candidate entries(?)
 ### 
 * Allow means to designate a candidate type of Faculty, Volunteer, Temp Worker, etc.
 * They will likely be revising the current forms to eliminate and/or generalize text.  Some fields might be removed.
