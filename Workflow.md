@@ -6,7 +6,7 @@
 * Do we need separate roles for access to Faculty vs Volunteer vs Etc?
 
 # Step 1: Initiate consent process
-* DRs will create a Candidate record, completing the equivalent of [_Notification and Authorization for Release of Information for Criminal Background Check_](https://medicine.uiowa.edu/.../Background%20Check%20Consent%20Form%202013%2520%25283%2529.pdf) plus the top part of _Notification and Authorization for Release of Information for Criminal Background Check_.
+* DRs will create a Candidate record, completing the equivalent of [Notification and Authorization for Release of Information for Criminal Background Check](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwilod7B4v_UAhVDSyYKHVchDwwQFggmMAA&url=https%3A%2F%2Fmedicine.uiowa.edu%2Ffacultyaffairs%2Ffacultyaffairs%2Fsites%2Fmedicine.uiowa.edu.facultyaffairs%2Ffiles%2Fwysiwyg_uploads%2FBackground%2520Check%2520Consent%2520Form%25202013%2520%25283%2529.pdf&usg=AFQjCNHCBXv_zZiQZuuZD9_4gcwrxZQ_0Q&cad=rja) plus the top part of _Notification and Authorization for Release of Information for Criminal Background Check_.
 * Candidate email will be generated with unique link (GUID) included.
 * HR admin(s) to be notified by email of new Candidate entries(?)
 ### 
